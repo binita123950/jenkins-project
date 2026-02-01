@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/Sushilcodes101/jenkins-docker-project.git'
+                    url: 'https://github.com/binita123950/jenkins-project.git'
             }
         }
 
